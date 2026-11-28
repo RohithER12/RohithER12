@@ -1,6 +1,6 @@
 # Hi, I'm Rohith ER 👋
 
-### Senior Go Backend Developer
+### Go Backend Developer
 
 I’m a **Go backend developer with 2+ years of professional experience** building scalable APIs, microservices, distributed systems, and production backend platforms.
 
